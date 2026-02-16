@@ -1,0 +1,276 @@
+{
+  "heading": "G6_HCF Applications",
+  "topics": [
+    {
+      "heading": "HCF Applications",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "A fruit seller has 24 bananas and 36 apples. He wants to make gift baskets with the same number of bananas and apples in each basket, without any fruit left. <br>What is the greatest number of baskets he can make, and how many bananas and apples will be in each basket?"
+    ],
+    "options": [
+      { "text": "6 baskets; 4 bananas and 6 apples" },
+      { "text": "12 baskets; 2 bananas and 3 apples" },
+      { "text": "12 baskets; 3 bananas and 2 apples" },
+      { "text": "24 baskets; 1 banana and 1 apple" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A teacher has 18 notebooks and 30 pens. She wants to make the same kits with no item left.<br><br> What is the greatest number of kits, and how many notebooks and pens are in each kit?"
+    ],
+    "options": [
+      { "text": "3 kits; 6 notebooks and 10 pens" },
+      { "text": "6 kits; 3 notebooks and 5 pens" },
+      { "text": "6 kits; 5 notebooks and 3 pens" },
+      { "text": "15 kits; 1 notebook and 2 pens" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A baker has 20 chocolate muffins and 30 vanilla muffins. He wants to pack them equally. <br><br>What is the greatest number of boxes, and how many of each muffin will be in one box?"
+    ],
+    "options": [
+      { "text": "10 boxes; 2 chocolate and 3 vanilla" },
+      { "text": "5 boxes; 4 chocolate and 6 vanilla" },
+      { "text": "10 boxes; 3 chocolates and 2 vanilla" },
+      { "text": "20 boxes; 1 chocolate and 1 vanilla" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A gardener has 18 rose plants and 24 lily plants. He wants to plant them in equal rows.<br><br> What is the greatest number of rows, and how many plants of each type will be in one row?"
+    ],
+    "options": [
+      { "text": "3 rows; 6 and 8" },
+      { "text": "6 rows; 4 and 3" },
+      { "text": "12 rows; 1 and 2" },
+      { "text": "6 rows; 3 and 4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A library has 24 science books and 36 math books. They are arranged into equal bundles.<br><br> What is the greatest number of bundles, and how many books of each type are in one bundle?"
+    ],
+    "options": [
+      { "text": "6 bundles; 4 and 6" },
+      { "text": "12 bundles; 2 and 3" },
+      { "text": "18 bundles; 1 and 2" },
+      { "text": "12 bundles; 1 and 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A fruit seller has 30 oranges and 45 apples. He wants to make gift baskets with the same number of oranges and apples in each basket, without any fruit left.<br><br> What is the greatest number of baskets he can make, and how many oranges and apples will be in each basket?"
+    ],
+    "options": [
+      { "text": "5 baskets; 6 oranges and 9 apples" },
+      { "text": "15 baskets; 3 oranges and 2 apples" },
+      { "text": "15 baskets; 2 oranges and 3 apples" },
+      { "text": "15 baskets; 1 orange and 1 apple" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A teacher has 24 chalks and 36 duster pads. She wants to make the same kits with no item left.<br><br> What is the greatest number of kits, and how many chalks and duster pads are in each kit?"
+    ],
+    "options": [
+      { "text": "12 kits; 4 and 6" },
+      { "text": "12 kits; 2 and 3" },
+      { "text": "12 kits; 1 and 2" },
+      { "text": "24 kits; 1 and 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A baker has 18 strawberry cupcakes and 30 chocolate cupcakes. He wants to pack them equally.<br><br> What is the greatest number of boxes, and how many of each cupcake will be in one box?"
+    ],
+    "options": [
+      { "text": "6 boxes; 3 strawberry and 5 chocolate cupcakes" },
+      { "text": "3 boxes; 6 strawberry and 10 chocolate cupcakes" },
+      { "text": "6 boxes; 5 strawberry and 3 chocolate cupcakes" },
+      { "text": "15 boxes; 1 strawberry and 2 chocolate cupcakes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A gardener has 20 sunflower plants and 30 marigold plants. He wants to plant them in equal rows.<br><br> What is the greatest number of rows, and how many plants of each type will be in one row?"
+    ],
+    "options": [
+      { "text": "10 rows; 2 and 3" },
+      { "text": "10 rows; 2 and 6" },
+      { "text": "15 rows; 1 and 2" },
+      { "text": "20 rows; 1 and 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A library has 18 history books and 27 geography books. They are arranged into equal bundles.<br><br> What is the greatest number of bundles, and how many books of each type are in one bundle?"
+    ],
+    "options": [
+      { "text": "3 bundles; 6 and 9" },
+      { "text": "9 bundles; 3 and 3" },
+      { "text": "18 bundles; 1 and 1" },
+      { "text": "9 bundles; 2 and 3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A shopkeeper has 20 biscuits and 30 cookies. He packs them into the maximum number of identical packets. <br><br>How many biscuits will be in each packet?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A farmer has 24 mangoes and 36 oranges. He makes the maximum number of equal baskets. <br><br>How many oranges will be in each basket?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "6" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A classroom has 18 red charts and 27 blue charts. The teacher makes the greatest number of equal display sets. <br><br>How many blue charts are in each set?"
+    ],
+    "options": [
+      { "text": "9" },
+      { "text": "6" },
+      { "text": "3" },
+      { "text": "2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A box contains 16 green balls and 24 yellow balls. They are packed into the maximum number of equal packets.<br><br> How many yellow balls will be in each packet?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A sports teacher has 30 cones and 75 markers. He packs them into the maximum number of equal sports kits. <br><br>How many markers will be in each kit?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A shopkeeper has 112 biscuits and 140 chocolates. He packs them into the maximum number of identical packets.<br><br> How many biscuits will be in each packet?"
+    ],
+    "options": [
+      { "text": "8" },
+      { "text": "7" },
+      { "text": "5" },
+      { "text": "4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A farmer has 120 apples and 168 pears. He makes the maximum number of equal baskets. <br><br>How many apples will be in each basket?"
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A classroom has 192 math charts and 288 science charts. The teacher makes the greatest number of equal display sets.<br><br> How many science charts are in each set?"
+    ],
+    "options": [
+      { "text": "4" },
+      { "text": "6" },
+      { "text": "3" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A box contains 84 red marbles and 140 blue marbles. They are packed into the maximum number of equal packets.<br><br> How many blue marbles will be in each packet?"
+    ],
+    "options": [
+      { "text": "5" },
+      { "text": "7" },
+      { "text": "10" },
+      { "text": "14" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A sports teacher has 96 whistles and 144 stopwatches. He packs them into the maximum number of equal sports kits. <br><br>How many stopwatches will be in each kit?"
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "8" },
+      { "text": "6" },
+      { "text": "3" }
+    ],
+    "answer": 3
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
